@@ -5,22 +5,22 @@
     "ekspresBusUpdated": "2026-08-20",
     "pksDataStatus": "live",
     "pksNote": "GTFS uzupełniony oficjalnymi oznaczeniami kursowania i czasami postojów PKS.",
-    "pksLastUpdated": "2026-11-28T11:46:06Z",
+    "pksLastUpdated": "2026-11-29T11:57:43Z",
     "schemaVersion": 2,
     "pksSource": "https://www.mpkrzeszow.pl/gtfs-pks/latest.zip",
-    "pksValidFrom": "2026-11-21",
+    "pksValidFrom": "2026-11-28",
     "pksValidUntil": "2026-12-31",
     "transferStop": "pks_stop_597",
     "ekspresBusWithdrawn": [
       "18:05"
     ],
-    "pksFeedSha256": "ecfab93dcfa25a3cf06990f9c2e801b06e11464e9ac5bec32cd5db93ea71d25c",
+    "pksFeedSha256": "a5c4bcc6a787cf0f091989f10122b0acf4f506ffa1ff8c27e271e0e886937929",
     "disabledDirections": [
       "glogow_ranizow"
     ],
     "routeCorrection": "Według korekty właściciela nie oferujemy Głogów → Raniżów ani powrotów z taką przesiadką.",
     "pksOfficialSource": "https://pks.rzeszow.pl/",
-    "pksOfficialValidFrom": "2026-11-21",
+    "pksOfficialValidFrom": "2026-11-28",
     "pksOfficialValidUntil": "2027-01-31"
   },
   "stops": {
@@ -176,7 +176,7 @@
       ],
       "excludeHolidays": true,
       "label": "Poniedziałek–piątek, bez świąt",
-      "startDate": "2026-11-21",
+      "startDate": "2026-11-28",
       "endDate": "2027-01-31",
       "source": "https://pks.rzeszow.pl/"
     },
@@ -193,7 +193,7 @@
       ],
       "excludeHolidays": true,
       "label": "Poniedziałek–piątek, bez świąt",
-      "startDate": "2026-11-21",
+      "startDate": "2026-11-28",
       "endDate": "2027-01-31",
       "source": "https://pks.rzeszow.pl/"
     },
@@ -1073,7 +1073,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1108,7 +1108,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1143,7 +1143,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1178,7 +1178,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1213,7 +1213,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1248,7 +1248,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1283,7 +1283,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1318,7 +1318,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1353,7 +1353,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1388,7 +1388,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1423,7 +1423,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1458,7 +1458,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1494,7 +1494,7 @@
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt, poza wakacjami letnimi",
         "excludeSummer": true,
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1529,7 +1529,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1564,7 +1564,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1599,7 +1599,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1634,7 +1634,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1669,7 +1669,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1704,7 +1704,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1739,7 +1739,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1774,7 +1774,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1809,7 +1809,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1844,7 +1844,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1879,7 +1879,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1914,7 +1914,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1949,7 +1949,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -1984,7 +1984,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2019,7 +2019,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2054,7 +2054,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2089,7 +2089,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2124,7 +2124,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2159,7 +2159,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2194,7 +2194,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -2232,7 +2232,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -2270,7 +2270,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -2308,7 +2308,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -2346,7 +2346,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -2384,7 +2384,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2419,7 +2419,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2454,7 +2454,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2489,7 +2489,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2524,7 +2524,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2559,7 +2559,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2594,7 +2594,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2629,7 +2629,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2664,7 +2664,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2699,7 +2699,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2734,7 +2734,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2769,7 +2769,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2804,7 +2804,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2839,7 +2839,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2874,7 +2874,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2909,7 +2909,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2944,7 +2944,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -2979,7 +2979,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3014,7 +3014,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3049,7 +3049,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3084,7 +3084,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3119,7 +3119,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3154,7 +3154,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3189,7 +3189,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3224,7 +3224,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -3259,7 +3259,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3297,7 +3297,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3335,7 +3335,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3373,7 +3373,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3411,7 +3411,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3449,7 +3449,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3487,7 +3487,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3525,7 +3525,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3563,7 +3563,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3601,7 +3601,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3639,7 +3639,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3677,7 +3677,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3715,7 +3715,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3753,7 +3753,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3791,7 +3791,7 @@
         ],
         "excludeHolidays": true,
         "label": "Soboty, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3819,7 +3819,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3849,7 +3849,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3879,7 +3879,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3909,7 +3909,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3939,7 +3939,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3969,7 +3969,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -3999,7 +3999,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4029,7 +4029,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4059,7 +4059,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4089,7 +4089,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4119,7 +4119,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4149,7 +4149,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4179,7 +4179,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4209,7 +4209,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4239,7 +4239,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4269,7 +4269,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4299,7 +4299,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4329,7 +4329,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4359,7 +4359,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4389,7 +4389,7 @@
       "calendarOverride": {
         "type": "sunday_or_holiday",
         "label": "Niedziele i święta",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/",
         "removeSpecial": [
@@ -4403,7 +4403,7 @@
       "id": "pks_gtfs_4300_63_597",
       "gtfsTripId": "4300",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "rzeszow_glogow",
       "time": "04:25",
       "arrivalTime": "04:57",
@@ -4421,7 +4421,7 @@
       "id": "pks_gtfs_4301_597_57",
       "gtfsTripId": "4301",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "glogow_rzeszow",
       "time": "05:50",
       "arrivalTime": "06:26",
@@ -4439,7 +4439,7 @@
       "id": "pks_gtfs_4304_63_597",
       "gtfsTripId": "4304",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "rzeszow_glogow",
       "time": "06:45",
       "arrivalTime": "07:18",
@@ -4457,7 +4457,7 @@
       "id": "pks_gtfs_4305_597_57",
       "gtfsTripId": "4305",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "glogow_rzeszow",
       "time": "08:09",
       "arrivalTime": "08:45",
@@ -4511,7 +4511,7 @@
       "id": "pks_gtfs_4308_63_597",
       "gtfsTripId": "4308",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "rzeszow_glogow",
       "time": "11:45",
       "arrivalTime": "12:17",
@@ -4529,7 +4529,7 @@
       "id": "pks_gtfs_4309_597_57",
       "gtfsTripId": "4309",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "glogow_rzeszow",
       "time": "13:11",
       "arrivalTime": "13:47",
@@ -4565,7 +4565,7 @@
       "id": "pks_gtfs_4311_597_57",
       "gtfsTripId": "4311",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "glogow_rzeszow",
       "time": "15:42",
       "arrivalTime": "16:18",
@@ -4583,7 +4583,7 @@
       "id": "pks_gtfs_4312_63_597",
       "gtfsTripId": "4312",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "rzeszow_glogow",
       "time": "15:25",
       "arrivalTime": "15:57",
@@ -4619,7 +4619,7 @@
       "id": "pks_gtfs_4313_597_57",
       "gtfsTripId": "4313",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "glogow_rzeszow",
       "time": "16:51",
       "arrivalTime": "17:27",
@@ -4799,7 +4799,7 @@
       "id": "pks_gtfs_4326_63_597",
       "gtfsTripId": "4326",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "rzeszow_glogow",
       "time": "06:25",
       "arrivalTime": "06:57",
@@ -4817,7 +4817,7 @@
       "id": "pks_gtfs_4327_597_57",
       "gtfsTripId": "4327",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "glogow_rzeszow",
       "time": "07:57",
       "arrivalTime": "08:33",
@@ -4907,7 +4907,7 @@
       "id": "pks_gtfs_4332_63_597",
       "gtfsTripId": "4332",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "rzeszow_glogow",
       "time": "13:15",
       "arrivalTime": "13:47",
@@ -4925,7 +4925,7 @@
       "id": "pks_gtfs_4333_597_57",
       "gtfsTripId": "4333",
       "carrier": "pks",
-      "line": "312W",
+      "line": "312",
       "direction": "glogow_rzeszow",
       "time": "14:42",
       "arrivalTime": "15:18",
@@ -5149,7 +5149,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5184,7 +5184,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5219,7 +5219,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5244,7 +5244,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5269,7 +5269,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5294,7 +5294,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5319,7 +5319,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5344,7 +5344,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5369,7 +5369,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5394,7 +5394,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5419,7 +5419,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5444,7 +5444,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5469,7 +5469,7 @@
       "calendarOverride": {
         "type": "school_days",
         "label": "Dni nauki szkolnej",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5504,7 +5504,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5539,7 +5539,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -5610,7 +5610,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -6491,7 +6491,7 @@
         ],
         "excludeHolidays": true,
         "label": "Poniedziałek–piątek, bez świąt",
-        "startDate": "2026-11-21",
+        "startDate": "2026-11-28",
         "endDate": "2027-01-31",
         "source": "https://pks.rzeszow.pl/"
       }
@@ -6528,11 +6528,11 @@
           ],
           "excludeHolidays": true,
           "label": "Poniedziałek–piątek, bez świąt",
-          "startDate": "2026-11-21",
+          "startDate": "2026-11-28",
           "endDate": "2027-01-31",
           "source": "https://pks.rzeszow.pl/"
         },
-        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;310;7755;0;2026-11-28;13990498;;25;;09:06;;0"
+        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;310;7755;0;2026-11-29;13990498;;25;;09:06;;0"
       }
     },
     {
@@ -6565,11 +6565,11 @@
           ],
           "excludeHolidays": true,
           "label": "Poniedziałek–piątek, bez świąt",
-          "startDate": "2026-11-21",
+          "startDate": "2026-11-28",
           "endDate": "2027-01-31",
           "source": "https://pks.rzeszow.pl/"
         },
-        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;313;7711;0;2026-11-28;13990498;;25;;11:00;;0"
+        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;313;7711;0;2026-11-29;13990498;;25;;11:00;;0"
       }
     }
   ]
