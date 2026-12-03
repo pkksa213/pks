@@ -5,7 +5,7 @@
     "ekspresBusUpdated": "2026-08-20",
     "pksDataStatus": "live",
     "pksNote": "GTFS uzupełniony oficjalnymi oznaczeniami kursowania i czasami postojów PKS.",
-    "pksLastUpdated": "2026-12-01T21:05:24Z",
+    "pksLastUpdated": "2026-12-03T02:18:34Z",
     "schemaVersion": 2,
     "pksSource": "https://www.mpkrzeszow.pl/gtfs-pks/latest.zip",
     "pksValidFrom": "2026-11-28",
@@ -14,7 +14,7 @@
     "ekspresBusWithdrawn": [
       "18:05"
     ],
-    "pksFeedSha256": "c9d3cfc6d612e4bb182b60ba53aa933d38ae42504cf77633f4daeed14442fa06",
+    "pksFeedSha256": "66f0e469edcdcf5b8a3546eed62e5c12d2e119bd6a61a7d2b75fc37ae94addbb",
     "disabledDirections": [
       "glogow_ranizow"
     ],
@@ -6532,7 +6532,7 @@
           "endDate": "2027-01-31",
           "source": "https://pks.rzeszow.pl/"
         },
-        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;310;7755;0;2026-12-01;13990498;;25;;09:06;;0"
+        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;310;7755;0;2026-12-03;13990498;;25;;09:06;;0"
       }
     },
     {
@@ -6569,7 +6569,7 @@
           "endDate": "2027-01-31",
           "source": "https://pks.rzeszow.pl/"
         },
-        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;313;7711;0;2026-12-01;13990498;;25;;11:00;;0"
+        "source": "https://pks.rzeszow.pl/tabliczki-przystankowe,203?opr_kontent=kurs&pkurs=1315;313;7711;0;2026-12-03;13990498;;25;;11:00;;0"
       }
     }
   ]
